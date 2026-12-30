@@ -1,0 +1,71 @@
+{
+  "title": "Exact Burning Numbers and Solver-Independent Integer-Weight Certificates for Square Grids and Square Tori",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Exact graph burning numbers, explicit legal ignition sequences, and solver-independent infeasibility certificates for two-dimensional square grids G(n) = P_n x P_n and square tori T(n) = C_n x C_n. Establishes 19 new exact square-grid burning numbers (n = 43, 48, 49, 52..59, 62..69) closing all remaining open ESA 2024 Table 5 intervals beyond previously determined values; provides solver-independent integer-weight dual certificates for 3 previously determined square-grid values (n = 60, 61, 70); and establishes 33 strictly new exact square-torus burning numbers across T(9)..T(50) (alongside 6 exact torus values and 3 open intervals implied by ball volume plus ESA 2024 grid bounds) together with an explicit correction to Wolfram MathWorld's displayed torus formula. Includes standalone C++20 and Python standard-library verifiers, 17 single-matrix integer dual certificates, 5 D_4 first-ignition branch proofs covering 2,130 canonical orbits, 6 exhaustive non-volume-bound torus impossibility proofs, and 64 explicit burning witnesses.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "keywords": [
+    "graph burning",
+    "burning number",
+    "square grid graphs",
+    "torus grid graphs",
+    "integer dual certificates",
+    "weak LP duality",
+    "symmetry branching",
+    "combinatorial optimization",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.4230/LIPIcs.ESA.2024.94",
+      "relation": "cites",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "10.1007/s00607-025-01436-9",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2511.18292",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.3390/math14061011",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:1505.03052",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2509.02562",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1002/rsa.70103",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2608.18967",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1080/15427951.2015.1103339",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    }
+  ]
+}
